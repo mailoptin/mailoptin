@@ -1,9 +1,9 @@
 === MailOptin - Grow & Engage Your Email List ===
 tags: popup, form, newsletter, forms, mailchimp, aweber, constant contact, campaignmonitor, campaign monitor, convertkit, contact form, activecampaign, drip, sendy, hubspot, mailerlite, sendinblue, klaviyo, mailjet, ontraport, salesforce, constantcontact, verticalresponse, vertical response, zoho, zoho crm, zoho campaigns, moosend, godaddy, getgist, sendlane, myemma, mailster, getresponse, autoresponder, lightbox, modal, emailoctopus, pop up, email, exit intent
-Requires at least: 6.4
+Requires at least: 6.9
 Requires PHP: 7.4
-Tested up to: 7.1
-Stable tag: 2.2.78.7
+Tested up to: 8.0
+Stable tag: 2.2.78.8
 License: GPL-2.0+
 
 Grow and engage your email list.
@@ -15,6 +15,11 @@ Best lead generation, email automation, and newsletter WordPress Plugin.
 See the website for more info https://mailoptin.io/
 
 == Changelog ==
+
+= 2.2.78.8 =
+* Updated salesforce api version to 68.0.
+* Fixed bug with Salesforce OAuth flow.
+* Speed up optin form rendering with many campaigns.
 
 = 2.2.78.7 =
 * Fixed security issue from unsanitized field mapping parameter.
