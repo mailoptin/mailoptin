@@ -3,7 +3,7 @@ tags: popup, form, newsletter, forms, mailchimp, aweber, constant contact, campa
 Requires at least: 6.9
 Requires PHP: 7.4
 Tested up to: 8.0
-Stable tag: 2.2.78.8
+Stable tag: 2.2.78.9
 License: GPL-2.0+
 
 Grow and engage your email list.
@@ -15,6 +15,11 @@ Best lead generation, email automation, and newsletter WordPress Plugin.
 See the website for more info https://mailoptin.io/
 
 == Changelog ==
+
+= 2.2.78.9 =
+* Security hardening for submission imports, error logs, emails, statistics and settings.
+* Password-protected posts are no longer included in new-post emails and posts digests.
+* Fixed bug where showing or submitting a form on an add-to-cart link could add the product to the cart again.
 
 = 2.2.78.8 =
 * Updated salesforce api version to 68.0.
