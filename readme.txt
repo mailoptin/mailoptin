@@ -20,6 +20,7 @@ See the website for more info https://mailoptin.io/
 * Security hardening for submission imports, error logs, emails, statistics and settings.
 * Password-protected posts are no longer included in new-post emails and posts digests.
 * Fixed bug where showing or submitting a form on an add-to-cart link could add the product to the cart again.
+* Fixed bug where a delayed new-post email could be sent more than once.
 
 = 2.2.78.8 =
 * Updated salesforce api version to 68.0.
