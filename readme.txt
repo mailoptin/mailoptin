@@ -17,10 +17,16 @@ See the website for more info https://mailoptin.io/
 == Changelog ==
 
 = 2.2.78.9 =
+* Added more datacenter support to Zoho.
 * Security hardening for submission imports, error logs, emails, statistics and settings.
-* Password-protected posts are no longer included in new-post emails and posts digests.
-* Fixed bug where showing or submitting a form on an add-to-cart link could add the product to the cart again.
+* Password-protected posts are no longer included in new-post emails and post digests.
+* Fixed a bug where showing or submitting a form on an add-to-cart link could add the product to the cart again.
 * Fixed bug where a delayed new-post email could be sent more than once.
+* WPML: scope posts digest language per campaign; map translations for targeting.
+* Fixed HubSpot api not fetching lists.
+* Fixed deprecated PHP and jQuery code, and crashes on PHP 8.
+* Source syncs: stop duplicate and unwanted contacts, keep consent in the background queue 
+* WooCommerce: don't sync block checkout customers who left the opt-in box unticked
 
 = 2.2.78.8 =
 * Updated salesforce api version to 68.0.
@@ -44,7 +50,7 @@ See the website for more info https://mailoptin.io/
 * Hardened public impression tracking so invalid requests cannot increment campaign stats or trigger tracking hooks.
 
 = 2.2.78.4 =
-* Updated HubSpot api version to 2026-09.
+* Updated Spot api version to 2026-09.
 * Updated Klaviyo api version to 2026-07-15.
 * Migrated Omnisend api from v3 to 2026-03-15.
 * Fixed bug where comment optin processed spam submissions.
