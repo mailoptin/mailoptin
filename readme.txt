@@ -3,7 +3,7 @@ tags: popup, form, newsletter, forms, mailchimp, aweber, constant contact, campa
 Requires at least: 6.9
 Requires PHP: 8.1
 Tested up to: 7.2
-Stable tag: 2.2.78.9
+Stable tag: 2.2.79.0
 License: GPL-2.0+
 
 Grow and engage your email list.
@@ -15,6 +15,9 @@ Best lead generation, email automation, and newsletter WordPress Plugin.
 See the website for more info https://mailoptin.io/
 
 == Changelog ==
+
+= 2.2.79.0 =
+* Fixed bug where a posts digest was skipped if the site's scheduled task ran more than an hour late.
 
 = 2.2.78.9 =
 * Added more datacenter support to Zoho.
