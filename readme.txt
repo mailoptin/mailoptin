@@ -18,6 +18,7 @@ See the website for more info https://mailoptin.io/
 
 = 2.2.79.0 =
 * Fixed bug where a posts digest was skipped if the site's scheduled task ran more than an hour late.
+* WPML: the optin chosen in the MailOptin block can now be translated. For existing pages, open and save them once in the block editor first.
 
 = 2.2.78.9 =
 * Added more datacenter support to Zoho.
